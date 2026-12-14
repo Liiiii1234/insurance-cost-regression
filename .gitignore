@@ -1,0 +1,17 @@
+# Local dataset and downloaded archives
+/Dataset3_Insurance.csv
+/insurance.csv
+*.zip
+
+# R session files and generated plot PDF
+/Rplots.pdf
+.Rhistory
+.RData
+.Rproj.user/
+
+# Local credentials and Python caches
+kaggle.json
+.kaggle/
+.env
+__pycache__/
+*.pyc
